@@ -1,0 +1,5 @@
+{
+  "name": "Collab HTML Editor",
+  "description": "Un editor HTML colaborativo en tiempo real para clases, usando CodeMirror y Firebase Realtime Database.",
+  "requestFramePermissions": []
+}
